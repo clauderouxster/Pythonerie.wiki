@@ -124,3 +124,10 @@ animer(image, 20)
 Ce qui donne:
 <img width="800" height="600" alt="8  Animation" src="https://github.com/user-attachments/assets/24a29d84-ec58-49d8-93c1-126b37e0bc19" />
 
+### Conclusion
+
+Ce projet est Open Source et il est libre d'utilisation. Je ne cherche pas à monter une entreprise, mais plutôt à promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
+
+Si cela vous intéresse, vous pouvez aussi lire le [mode d'emploi](https://clauderouxster.github.io/Pythonerie/guide.html) destiné à un public jeune.
+
+
