@@ -19,8 +19,9 @@ Et pourquoi ne pas construire aussi une interface dans le Web, où l'on peut éc
 Et puisque jouer est souvent le premier pas, j'ai aussi quelques jeux sympas tout droit sortis des années 80:
 
 - Serpent
-- Envahisseurs
 - Casse-briques
+- Envahisseurs
+- Astéroïdes
 
 D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme autrefois avec Basic.
 
