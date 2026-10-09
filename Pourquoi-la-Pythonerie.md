@@ -41,5 +41,36 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement [ici](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
 
-Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis.
+Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargement_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
+
+Le langage est entièrement en français, mais avec une syntaxe Python:
+
+```Python
+# 3. Les boucles : pour et tantque
+
+# pour ... dans : répéter pour chaque valeur
+affiche("Table de 7 :")
+pour i dans intervalle(1, 11):
+    affiche(i, "x 7 =", i * 7)
+
+# On parcourt aussi une liste
+fruits = ["pomme", "poire", "cerise"]
+pour fruit dans fruits:
+    affiche("J'aime les", fruit + "s")
+
+# tantque : répéter tant qu'une condition est vraie
+n = 1
+tantque n < 1000:
+    n = n * 2
+affiche("Première puissance de 2 au-delà de 1000 :", n)
+
+# sortir quitte la boucle, continuer passe au tour suivant
+pour i dans intervalle(10):
+    si i == 3:
+        continuer
+    si i == 7:
+        sortir
+    affiche("i =", i)
+
+```
 
