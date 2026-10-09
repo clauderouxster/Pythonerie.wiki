@@ -8,7 +8,7 @@ A l'époque, il n'y avait guère de choix. On ouvrait l'ordinateur directement d
 
 Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certaine complexité d'installation des bibliothèques nécessaires. J'ai longtemps rêvé de mettre à disposition un environnement qui nous ramènerait à la simplicité d'antan. Enfin, à une certaine simplicité.
 
-### Python
+### Python en français
 
 J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un intepréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité du Javascript, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
 
