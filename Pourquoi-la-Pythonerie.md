@@ -10,7 +10,7 @@ Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certai
 
 ### Python en français
 
-J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un interpréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité ce langage, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
+Le Python qui tourne dans le navigateur repose sur un langage de programmation que j'ai créé, il y a quelques années: [LispE](https://github.com/naver/lispe) et que j'ai compilé en WASM, ce qui permet de l'exécuter dans le navigateur. LispE a été conçu pour communiquer de façon transparente avec Javascript, ce qui permet d'étendre le langage avec des fonctionnalités multimédias sans trop de difficulté. Le langage a été aussi conçu pour facilement _transpiler_ d'autres langages. La transpilation est une opération qui consiste à transformer les instructions d'un langage en autre langage. Ici, nous transpilons du Python en LispE, l'ensemble du mécanisme est d'ailleurs accessible à cette adresse: [transpilateur]()
 
 Et si on doit faire un Python, pourquoi ne pas le franciser...
 
