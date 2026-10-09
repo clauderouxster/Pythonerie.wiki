@@ -117,7 +117,11 @@ Ce qui donne:
 
 ### Conclusion
 
-Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Je ne cherche pas à monter une entreprise, mais plutôt à promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
+Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
+
+J'ai voulu créer un environnement qui rappelle un peu les origines de la microinformatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoique ce soit. Et le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
+
+Enfin, le choix du français, je sais, peut faire débat, mais je me souviens de mes propres déboires à mes débuts, et je crois sincèrement que ce choix pourra aider de jeunes enfants à démarrer. 
 
 Si cela vous intéresse, vous pouvez aussi lire le [mode d'emploi](https://clauderouxster.github.io/Pythonerie/guide.html) destiné à un public jeune.
 
