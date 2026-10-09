@@ -39,7 +39,7 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 ### La Pythonerie
 
-La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement [ici](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
+La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement ici: [La Pythonerie](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
 
 Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargement_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
 
@@ -126,7 +126,7 @@ Ce qui donne:
 
 ### Conclusion
 
-Ce projet est Open Source et il est libre d'utilisation. Je ne cherche pas à monter une entreprise, mais plutôt à promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
+Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Je ne cherche pas à monter une entreprise, mais plutôt à promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
 
 Si cela vous intéresse, vous pouvez aussi lire le [mode d'emploi](https://clauderouxster.github.io/Pythonerie/guide.html) destiné à un public jeune.
 
