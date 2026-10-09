@@ -33,6 +33,8 @@ La Pythonerie est un environnement complet qui tourne dans le navigateur. Vous p
 
 Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargements_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
 
+Il faut enfin noter que la légèreté de l'ensemble fait que le serveur peut tourner sur un Raspberry Oi et ne requiert pas de monstre informatique hors de prix.
+
 Le langage est entièrement en français, mais avec une syntaxe Python:
 
 ```Python
@@ -118,9 +120,8 @@ Ce qui donne:
 
 En mode Web, la Pythonerie est parfaitement compatible avec le RGPD européen et avec ses équivalents canadiens, la LPRPDE et la Loi 25 du Québec. Tout s'exécute dans le navigateur : une fois la page chargée, rien ne transite par le réseau. Aucune donnée n'est envoyée à un serveur, il n'y a ni cookie, ni mesure d'audience, ni service tiers (l'éditeur et les polices de caractères sont fournis par le site lui-même). Le nom de l'élève sert seulement à nommer les archives ; il est oublié à la fermeture de l'onglet. 
 
-Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne sur une machine dans une école. Dans ce cas, l'école devra elle-même vérifier que son installation est conforme. En revanche, il faut bien se rappeler que l'exécution se fait _dans le navigateur_ et que le serveur ne fait que _servir_ l'application Web au démarrage et recevoir les archives des programmes produits par les élèves. Ces archives restent par conséquent sur le serveur de l'école.
+Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne sur une machine dans une école. Dans ce cas, l'école devra elle-même vérifier que son installation est conforme. En revanche, il faut bien se rappeler que l'exécution se fait _dans le navigateur_ et que le serveur ne fait que _servir_ l'application Web au démarrage et recevoir les archives des programmes produits par les élèves. Ces archives restent donc sur le serveur de l'école.
 
-Il faut enfin noter que la légèreté de l'ensemble fait que le serveur peut tourner sur un raspberry pi et ne requiert pas de monstre informatique hors de prix.
 
 ### Conclusion
 
