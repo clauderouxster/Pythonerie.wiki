@@ -10,7 +10,7 @@ Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certai
 
 ### Python en français
 
-J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un intepréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité du Javascript, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
+J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un intepréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité ce langage, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
 
 Et si on doit faire un Python, pourquoi ne pas le franciser...
 
@@ -76,7 +76,7 @@ L'environnement vient avec un vingtaine de programmes fournis en exemple que l'�
 
 Le navigateur est universel et il possède tout ce qu'il faut pour jouer de la musique ou afficher des images. En revanche, beaucoup de ces manipulations sont assez complexes à réaliser en Javascript.
 
-Sauf que La Pythonerie peut communiquer directement avec Javascript.
+Sauf que La Pythonerie peut communiquer directement avec lui.
 
 Ainsi beaucoup d'instructions sont en réalité directement implantées en Javascript, en particulier les instructions multimédias, pour le son et l'image. Le langage sous-jacent a été justement conçu pour pouvoir exécuter du Javascript directement, même s'il fournit près de 500 instructions natives.
 
