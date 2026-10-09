@@ -114,6 +114,10 @@ animer(image, 20)
 Ce qui donne:
 <img width="800" height="600" alt="8  Animation" src="https://github.com/user-attachments/assets/24a29d84-ec58-49d8-93c1-126b37e0bc19" />
 
+### RGPD
+
+La Pythonerie est parfaitement compatible avec le RGPD européen et avec ses équivalents canadiens, la LPRPDE et la Loi 25 du Québec. Tout s'exécute dans le navigateur : une fois la page chargée, rien ne transite par le réseau. Aucune donnée n'est envoyée à un serveur, il n'y a ni cookie, ni mesure d'audience, ni service tiers (l'éditeur et les polices de caractères sont fournis par le site lui-même). Le nom de l'élève sert seulement à nommer les archives ; il est oublié à la fermeture de l'onglet. 
+
 ### Conclusion
 
 Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
