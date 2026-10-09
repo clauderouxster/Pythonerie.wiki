@@ -33,7 +33,7 @@ La Pythonerie est un environnement complet qui tourne dans le navigateur. Vous p
 
 Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargements_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
 
-Il faut enfin noter que la légèreté de l'ensemble fait que le serveur peut tourner sur un Raspberry Oi et ne requiert pas de monstre informatique hors de prix.
+Il faut enfin noter que la légèreté de l'ensemble fait que le serveur peut tourner sur un Raspberry Pi et ne requiert pas de monstre informatique hors de prix.
 
 Le langage est entièrement en français, mais avec une syntaxe Python:
 
