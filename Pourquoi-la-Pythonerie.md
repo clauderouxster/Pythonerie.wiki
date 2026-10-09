@@ -10,7 +10,7 @@ Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certai
 
 ### Python en français
 
-Le Python de la Pythonerie tourne dans le navigateur via un langage de programmation que j'ai créé il y a quelques années: [LispE](https://github.com/naver/lispe). LispE est compilé en WASM, ce qui permet de l'exécuter dans le navigateur. Il a été de plus conçu pour communiquer de façon transparente avec Javascript, ce qui permet d'étendre le langage avec des fonctionnalités multimédias sans trop de difficulté. Le langage a été aussi construit pour facilement _transpiler_ d'autres langages. La transpilation est une opération qui consiste à transformer les instructions d'un langage en autre langage. Ici, nous transpilons du Python en LispE, l'ensemble du mécanisme est d'ailleurs accessible à cette adresse: [transpilateur](https://github.com/clauderouxster/Pythonerie/tree/main/docs/basic)
+Le Python de la Pythonerie tourne dans le navigateur via un langage de programmation que j'ai créé il y a quelques années: [LispE](https://github.com/naver/lispe). LispE est compilé en WASM, ce qui permet de l'exécuter dans le navigateur. Il a été de plus conçu pour communiquer de façon transparente avec Javascript, ce qui permet d'étendre le langage avec des fonctionnalités multimédias sans trop de difficulté. Le langage a été aussi construit pour facilement _transpiler_ d'autres langages. La transpilation est une opération qui consiste à transformer les instructions d'un langage en un autre langage. Ici, nous transpilons du Python en LispE, l'ensemble du mécanisme est d'ailleurs accessible à cette adresse: [transpilateur](https://github.com/clauderouxster/Pythonerie/tree/main/docs/basic)
 
 Et si on doit faire un Python, pourquoi ne pas le franciser...
 
@@ -118,7 +118,9 @@ Ce qui donne:
 
 En mode Web, la Pythonerie est parfaitement compatible avec le RGPD européen et avec ses équivalents canadiens, la LPRPDE et la Loi 25 du Québec. Tout s'exécute dans le navigateur : une fois la page chargée, rien ne transite par le réseau. Aucune donnée n'est envoyée à un serveur, il n'y a ni cookie, ni mesure d'audience, ni service tiers (l'éditeur et les polices de caractères sont fournis par le site lui-même). Le nom de l'élève sert seulement à nommer les archives ; il est oublié à la fermeture de l'onglet. 
 
-Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne sur une machine dans une école. Dans ce cas, l'école devra elle-même vérifier que son installation est conforme. En revanche, il faut bien se rappeler que l'exécution se fait _dans le navigateur_ et que le serveur ne fait que _servir_ l'application Web au démarrage.
+Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne sur une machine dans une école. Dans ce cas, l'école devra elle-même vérifier que son installation est conforme. En revanche, il faut bien se rappeler que l'exécution se fait _dans le navigateur_ et que le serveur ne fait que _servir_ l'application Web au démarrage et recevoir les archives des programmes produits par les élèves. Ces archives restent par conséquent sur le serveur de l'école.
+
+Il faut enfin noter que la légèreté de l'ensemble fait que le serveur peut tourner sur un raspberry pi et ne requiert pas de monstre informatique hors de prix.
 
 ### Conclusion
 
