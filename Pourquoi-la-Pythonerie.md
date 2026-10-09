@@ -131,6 +131,6 @@ J'ai voulu créer un environnement qui rappelle un peu les origines de la micro-
 
 Enfin, le choix du français, je sais, peut faire débat, mais je me souviens de mes propres déboires à mes débuts, et je crois sincèrement que ce choix pourra aider de jeunes enfants à démarrer. 
 
-Si cela vous intéresse, vous pouvez aussi lire le [mode d'emploi](https://clauderouxster.github.io/Pythonerie/guide.html) destiné à un public jeune.
+Si cela vous intéresse, vous pouvez aussi lire le [mode d'emploi](https://clauderouxster.github.io/Pythonerie/guide.html) destiné à un jeune public.
 
 
