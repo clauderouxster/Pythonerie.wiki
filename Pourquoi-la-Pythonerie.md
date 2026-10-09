@@ -39,4 +39,7 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 ### La Pythonerie
 
-La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement [ici]()
+La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement [ici](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
+
+Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis.
+
