@@ -8,21 +8,11 @@ A l'époque, il n'y avait guère de choix. On ouvrait l'ordinateur directement d
 
 Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certaine complexité d'installation des bibliothèques nécessaires. J'ai longtemps rêvé de mettre à disposition un environnement qui nous ramènerait à la simplicité d'antan. Enfin, à une certaine simplicité.
 
-### Langage de programmation
-
-Parce qu'aujourd'hui ma partie ce sont les langages de programmation. Et ça tombe bien, j'en ai fait un. Et en plus il tourne dans le navigateur sous la forme d'une bibliothèque WASM... J'ai tout ce qu'il faut pour recréer l'expérience du passé...
-
-Le problème c'est que c'est un _Lisp._
-
-Il a quelques avantages, il est rapide, il est parfaitement à l'aise avec la boucle d'événements de Javascript, au cas où des gens seraient intéressés par ce genre de remarques.
-
-Mais ça reste un Lisp, et pour des raisons qui ne m'échappent qu'à moitié, je doute que ce soit le langage parfait pour apprendre.
-
 ### Python
 
-Alors, la solution, c'est la transpilation... On écrit en Python et hop!!! on retraduit directe en LispE pour l'exécution... Ni vu ni connu...
+J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un intepréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité du Javascript, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
 
-Et si on doit faire un Python, pourquoi ne pas le franciser... Je peux tout faire, puisque je contrôle tout.
+Et si on doit faire un Python, pourquoi ne pas le franciser...
 
 Et pourquoi ne pas construire aussi une interface dans le Web, où l'on peut écrire et exécuter du code. Comme ça n'importe qui sans installation complexe peut commencer à jouer avec.
 
@@ -39,7 +29,7 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 ### La Pythonerie
 
-La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement ici: [La Pythonerie](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
+La Pythonerie est un environnement complet qui tourne dans le navigateur. Vous pouvez le tester directement ici: [La Pythonerie](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
 
 Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargement_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
 
@@ -85,9 +75,10 @@ L'environnement vient avec un vingtaine de programmes fournis en exemple que l'�
 ### Le navigateur
 
 Le navigateur est universel et il possède tout ce qu'il faut pour jouer de la musique ou afficher des images. En revanche, beaucoup de ces manipulations sont assez complexes à réaliser en Javascript.
+
 Sauf que La Pythonerie peut communiquer directement avec Javascript.
 
-De façon transparente. Un certain nombre d'instructions du langage appelle en réalité Javascript en sous-main, pour effectuer ces opérations de façon efficace et simple:
+Ainsi beaucoup d'instructions sont en réalité directement implantées en Javascript, en particulier les instructions multimédias, pour le son et l'image. Le langage sous-jacent a été justement conçu pour pouvoir exécuter du Javascript directement, même s'il fournit près de 500 instructions natives.
 
 
 ```Python
