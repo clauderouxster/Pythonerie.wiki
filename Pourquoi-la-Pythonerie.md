@@ -80,3 +80,47 @@ L'environnement vient avec un vingtaine de programmes fournis en exemple que l'�
 
 
 <img width="800" height="600" alt="11  Courbe mathématique" src="https://github.com/user-attachments/assets/19a63c35-a3cc-403e-b674-b48c10f41948" />
+
+
+### Le navigateur
+
+Le navigateur est universel et il possède tout ce qu'il faut pour jouer de la musique ou afficher des images. En revanche, beaucoup de ces manipulations sont assez complexes à réaliser en Javascript.
+Sauf que La Pythonerie peut communiquer directement avec Javascript.
+
+De façon transparente. Un certain nombre d'instructions du langage appelle en réalité Javascript en sous-main, pour effectuer ces opérations de façon efficace et simple:
+
+
+```Python
+# 8. Une balle qui rebondit
+# animer(fonction, délai) appelle la fonction toutes les "délai" millisecondes.
+# Clique sur « Arrêter » pour stopper l'animation.
+
+x = 100
+y = 100
+dx = 6
+dy = 4.5
+rayon = 25
+
+fonction image():
+    # += dans une fonction modifie la variable du programme (sinon, on écrit x =: valeur)
+    x += dx
+    y += dy
+    # On rebondit sur les bords
+    si x < rayon ou x > largeur() - rayon:
+        dx *= -1
+    si y < rayon ou y > hauteur() - rayon:
+        dy *= -1
+    fond("gris foncé")
+    couleur("orange")
+    disque(x, y, rayon)
+    couleur("blanc")
+    taille_texte(18)
+    texte(10, 10, f"x = {arrondi(x)}   y = {arrondi(y)}")
+
+cache_tortue()
+animer(image, 20)
+```
+
+Ce qui donne:
+<img width="800" height="600" alt="8  Animation" src="https://github.com/user-attachments/assets/24a29d84-ec58-49d8-93c1-126b37e0bc19" />
+
