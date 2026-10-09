@@ -2,7 +2,7 @@
 
 Je suis revenu de vacances et l'ordinateur que mon père a acheté à Noël trône sur le bureau. C'est un bloc blanc qui comprend le clavier, le lecteur de cassette ainsi que toute l'électronique de l'ordinateur avec en face un écran qui affiche l'invite de commande en vert clignotant: _Ready._ Pour toute documentation, j'ai un cahier entièrement en anglais que je ne comprends qu'à moitié. Le dictionnaire bilingue ne m'aide guère: _Mais c'est quoi un pixel???_ 
 
-Je mets un certain à comprendre comment lire un programme depuis une cassette et il me faut quelques jours avant de commencer à écrire mes premières lignes de code. A partir de ce moment là, le goût de la programmation ne me quittera plus.
+Je mets un certain temps à comprendre comment lire un programme depuis une cassette et il me faut quelques jours avant de commencer à écrire mes premières lignes de code. A partir de ce moment là, le goût de la programmation ne me quittera plus.
 
 A l'époque, il n'y avait guère de choix. On ouvrait l'ordinateur directement dans l'environnement du Basic qui était à la fois le langage de programmation et le _shell._ Mais cette simplicité offrait aussi une approche plus directe de la programmation. On ouvrait la machine et on pouvait commencer à taper notre code et à l'exécuter directement.
 
@@ -10,7 +10,7 @@ Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certai
 
 ### Python en français
 
-J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un intepréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité ce langage, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
+J'ai créé mon propre interpréteur Python, je ne rentrerai pas dans les détails, mais celui-ci repose sur un interpréteur WASM, qui a été conçu pour communiquer de façon transparente avec Javascript. Plus exactement, certaines instructions liées aux sons et aux images exécutent en réalité ce langage, ce qui permet d'offrir un jeu simple d'instructions qui font des choses très complexes.
 
 Et si on doit faire un Python, pourquoi ne pas le franciser...
 
@@ -18,7 +18,7 @@ Et pourquoi ne pas construire aussi une interface dans le Web, où l'on peut éc
 
 Et puisque jouer est souvent le premier pas, j'ai aussi quelques jeux sympas tout droit sortis des années 80:
 
-- Snake
+- Serpent
 - Envahisseurs
 - Casse-briques
 
@@ -31,7 +31,7 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 La Pythonerie est un environnement complet qui tourne dans le navigateur. Vous pouvez le tester directement ici: [La Pythonerie](https://clauderouxster.github.io/Pythonerie/), mais vous pouvez aussi l'installer via un serveur Python.
 
-Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargement_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
+Chaque élève peut ainsi écrire ses programmes, les tester et les enregistrer sur disque pour les partager avec ses amis. Si un serveur Python est installé, alors il suffit aux élèves de créer une archive pour que celle-ci s'enregistre dans le répertoire _Téléchargements_ de leur machine, mais aussi dans un répertoire consacré dans la machine de l'enseignant.
 
 Le langage est entièrement en français, mais avec une syntaxe Python:
 
@@ -66,8 +66,7 @@ pour i dans intervalle(10):
 
 
 ### Exemples
-L'environnement vient avec un vingtaine de programmes fournis en exemple que l'élève peut charger et exécuter dans son navigateur. Certains programmes sont plus éducatifs que d'autres:
-
+L'environnement vient avec une vingtaine de programmes fournis en exemple que l'élève peut charger et exécuter dans son navigateur: 
 
 <img width="800" height="600" alt="11  Courbe mathématique" src="https://github.com/user-attachments/assets/19a63c35-a3cc-403e-b674-b48c10f41948" />
 
@@ -119,7 +118,7 @@ Ce qui donne:
 
 Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
 
-J'ai voulu créer un environnement qui rappelle un peu les origines de la microinformatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoique ce soit. Et le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
+J'ai voulu créer un environnement qui rappelle un peu les origines de la micro-informatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoi que ce soit. Et le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
 
 Enfin, le choix du français, je sais, peut faire débat, mais je me souviens de mes propres déboires à mes débuts, et je crois sincèrement que ce choix pourra aider de jeunes enfants à démarrer. 
 
