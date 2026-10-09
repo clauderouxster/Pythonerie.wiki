@@ -74,3 +74,9 @@ pour i dans intervalle(10):
 
 ```
 
+
+### Exemples
+L'environnement vient avec un vingtaine de programmes fournis en exemple que l'élève peut charger et exécuter dans son navigateur. Certains programmes sont plus éducatifs que d'autres:
+
+
+<img width="800" height="600" alt="11  Courbe mathématique" src="https://github.com/user-attachments/assets/19a63c35-a3cc-403e-b674-b48c10f41948" />
