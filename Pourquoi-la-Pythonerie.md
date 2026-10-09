@@ -36,3 +36,7 @@ D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme
 
 
 <img width="800" height="600" alt="17  Les envahisseurs de l&#39;espace" src="https://github.com/user-attachments/assets/9a6d9e9d-bf70-4898-82da-6aea8b5444e7" />
+
+### La Pythonerie
+
+La Pythonerie est un environnement complet qui tourne dans le navigateur. Il est disponible directement [ici]()
