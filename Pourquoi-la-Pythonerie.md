@@ -8,3 +8,31 @@ A l'époque, il n'y avait guère de choix. On ouvrait l'ordinateur directement d
 
 Aujourd'hui, Python offre en partie cette simplicité, mais au prix d'une certaine complexité d'installation des bibliothèques nécessaires. J'ai longtemps rêvé de mettre à disposition un environnement qui nous ramènerait à la simplicité d'antan. Enfin, à une certaine simplicité.
 
+### Langage de programmation
+
+Parce qu'aujourd'hui ma partie ce sont les langages de programmation. Et ça tombe bien, j'en ai fait un. Et en plus il tourne dans le navigateur sous la forme d'une bibliothèque WASM... J'ai tout ce qu'il faut pour recréer l'expérience du passé...
+
+Le problème c'est que c'est un _Lisp._
+
+Il a quelques avantages, il est rapide, il est parfaitement à l'aise avec la boucle d'événements de Javascript, au cas où des gens seraient intéressés par ce genre de remarques.
+
+Mais ça reste un Lisp, et pour des raisons qui ne m'échappent qu'à moitié, je doute que ce soit le langage parfait pour apprendre.
+
+### Python
+
+Alors, la solution, c'est la transpilation... On écrit en Python et hop!!! on retraduit directe en LispE pour l'exécution... Ni vu ni connu...
+
+Et si on doit faire un Python, pourquoi ne pas le franciser... Je peux tout faire, puisque je contrôle tout.
+
+Et pourquoi ne pas construire aussi une interface dans le Web, où l'on peut écrire et exécuter du code. Comme ça n'importe qui sans installation complexe peut commencer à jouer avec.
+
+Et puisque jouer est souvent le premier pas, j'ai aussi quelques jeux sympas tout droit sortis des années 80:
+
+- Snake
+- Envahisseurs
+- Casse-briques
+
+D'un côté le code, de l'autre l'exécution. Dans le même environnement, comme autrefois avec Basic.
+
+
+<img width="800" height="600" alt="17  Les envahisseurs de l&#39;espace" src="https://github.com/user-attachments/assets/9a6d9e9d-bf70-4898-82da-6aea8b5444e7" />
