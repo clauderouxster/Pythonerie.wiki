@@ -123,11 +123,13 @@ En mode Web, la Pythonerie est parfaitement compatible avec le RGPD européen et
 
 Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne sur une machine dans une école. Dans ce cas, l'école devra elle-même vérifier que son installation est conforme. En revanche, il faut bien se rappeler que l'exécution se fait _dans le navigateur_ et que le serveur ne fait que _servir_ l'application Web au démarrage et recevoir les archives des programmes produits par les élèves. Ces archives restent donc sur le serveur de l'école.
 
+### Anthropic: IA
+
+Ce projet présente une autre particularité. Il propose sur sa page de garde un fichier dont le nom: [POUR_CLAUDE.md]()
 
 ### Conclusion
 
-Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. D'ailleurs, si vous vous rendez sur la page de garde du GitHub, vous verrez que j'ai aussi mis à disposition un fichier de compétences pour qu'une IA puisse écrire du Python de la Pythonerie directement.
-
+Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. 
 J'ai voulu créer un environnement qui rappelle un peu les origines de la micro-informatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoi que ce soit. Et le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
 
 Enfin, le choix du français, je sais, peut faire débat, mais je me souviens de mes propres déboires à mes débuts, et je crois sincèrement que ce choix pourra aider de jeunes enfants à démarrer. 
