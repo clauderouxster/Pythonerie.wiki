@@ -128,7 +128,7 @@ Les conditions sont évidemment différentes dans le cas d'un serveur qui tourne
 Ce projet présente une autre particularité. Il propose sur sa page de garde un fichier dont le nom: [POUR_CLAUDE.md](https://github.com/clauderouxster/Pythonerie/blob/main/POUR_CLAUDE.md) a pour rôle de renseigner un modèle _Claude_ ou un autre d'ailleurs sur la meilleure façon d'utiliser cet environnement. Ainsi, vous pouvez demander à un modèle de _Claude_ de générer des programmes compatibles avec cette interface.
 
 Non seulement, il connait les spécificités du Python francisé de La Pythonerie, mais il est capable sans difficulté de générer des jeux graphiques. D'ailleurs _tous les jeux proposés ici_ ont été générés par Claude.
-Il connaît la syntaxe mais aussi les instructions particulières pour manipuler la souris ou le clavier.
+Il connaît la syntaxe mais aussi les instructions particulières pour manipuler souris et clavier dans un environnement graphique. Il pourra aussi vous renseigner rapidement sur les meilleures instructions pour résoudre tel et tel problème. 
 
 N'hésitez donc pas à faire pointer _Claude_ vers ce repo GitHub, il saura en faire bon usage.
 
