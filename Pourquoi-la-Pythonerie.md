@@ -135,7 +135,9 @@ N'hésitez donc pas à faire pointer _Claude_ vers ce repo GitHub, il saura en f
 ### Conclusion
 
 Ce projet est Open Source et il est disponible ici: [La Pythonerie](https://github.com/clauderouxster/Pythonerie). Mon ambition est de promouvoir l'informatique à l'âge de l'IA. 
-J'ai voulu créer un environnement qui rappelle un peu les origines de la micro-informatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoi que ce soit. Et le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
+J'ai voulu créer un environnement qui rappelle un peu les origines de la micro-informatique et qui offre à des enfants un espace où ils peuvent expérimenter, sans devoir disposer d'une machine puissante et sans avoir besoin d'installer quoi que ce soit. 
+
+D'ailleurs, si l'on devait être un poil honnête, le fait de tourner dans le navigateur protège aussi la machine de la maison, aucun risque que des fichiers importants ne soient détruits par inadvertance.
 
 Enfin, le choix du français, je sais, peut faire débat, mais je me souviens de mes propres déboires à mes débuts, et je crois sincèrement que ce choix pourra aider de jeunes enfants à démarrer. 
 
